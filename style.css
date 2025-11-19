@@ -1,0 +1,102 @@
+body {
+    background-color: #121212;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+.calculator {
+    width: 360px;
+    background-color: #1a1a1a;
+    border-radius: 24px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.display-container {
+    margin-bottom: 20px;
+}
+
+.display {
+    background-color: transparent;
+    color: white;
+    text-align: right;
+    padding: 30px 20px;
+    font-size: 48px;
+    font-weight: 300;
+    border: none;
+    outline: none;
+    width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn-calc {
+    height: 72px;
+    border-radius: 36px;
+    font-size: 24px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.1s ease;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn-calc:active {
+    transform: scale(0.95);
+    opacity: 0.8;
+}
+
+.btn-number {
+    background-color: #333333;
+    color: white;
+}
+
+.btn-operator {
+    background-color: #fe9500;
+    color: white;
+}
+
+.btn-function {
+    background-color: #a5a5a5;
+    color: black;
+}
+
+.btn-zero {
+    grid-column: span 2;
+}
+
+.btn-equals {
+    background-color: #fe9500;
+    color: white;
+}
+
+/* Hover effektlari (faqat kompyuterda ishlaydi) */
+@media (hover: hover) {
+    .btn-number:hover {
+        background-color: #444444;
+    }
+    
+    .btn-operator:hover {
+        background-color: #ffaa33;
+    }
+    
+    .btn-function:hover {
+        background-color: #bbbbbb;
+    }
+    
+    .btn-equals:hover {
+        background-color: #ffaa33;
+    }
+}
